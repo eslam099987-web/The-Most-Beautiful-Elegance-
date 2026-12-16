@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | The Most Beautiful Elegance</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="logo">
+            THE MOST BEAUTIFUL <span>ELEGANCE</span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="collection.html">Collection</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+            <h1>Contact Us</h1>
+            <p>We are here to help you.</p>
+        </section>
+
+        <section class="contact-section section-padding">
+
+            <div class="contact-intro">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h2>Let's Talk About Elegance</h2>
+                <p>
+                    Have a question about our collection?
+                    Send us a message and we will be happy to hear from you.
+                </p>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject"
+                       placeholder="Enter the subject" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="5"
+                          placeholder="Write your message here..." required></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+
+                <p id="form-message" class="form-message" aria-live="polite"></p>
+
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a href="index.html" class="footer-logo">THE MOST BEAUTIFUL ELEGANCE</a>
+        <p>Elegance in Every Detail.</p>
+        <p class="copyright">&copy; 2026 The Most Beautiful Elegance. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
